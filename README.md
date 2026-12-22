@@ -156,3 +156,7 @@ npm run setup
 当前没有 `uninstall` 子命令。Agent 应按[卸载说明](docs/uninstall.md)检查实际安装后清理；`stop` 只停止 watch/执行器，**不会关闭专用浏览器，也不会卸载程序**。
 
 非官方项目，与腾讯、OpenAI、Anthropic 无隶属关系。
+
+## 许可证
+
+本项目采用 MITNC-1.0（MIT + NO CLAUDE）许可证，详见 [LICENSE](LICENSE)。
